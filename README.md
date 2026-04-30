@@ -2,9 +2,9 @@
 
 **Empowering Healthcare Through Advanced Diagnostics**
 
-Om Surgical Concern Pvt. Ltd. is a leading importer and distributor of medical and scientific equipment, diagnostic kits, and in-vitro diagnostic (IVD) solutions in Nepal. :contentReference[oaicite:1]{index=1}  
+Om Surgical Concern Pvt. Ltd. is a leading importer and distributor of medical and scientific equipment, diagnostic kits, and in-vitro diagnostic (IVD) solutions in Nepal. 
 
-With over two decades of experience, the company is committed to delivering high-quality, research-driven, and cost-effective healthcare solutions that enhance diagnostic capabilities across the country. :contentReference[oaicite:2]{index=2}  
+With over two decades of experience, the company is committed to delivering high-quality, research-driven, and cost-effective healthcare solutions that enhance diagnostic capabilities across the country.
 
 ---
 
